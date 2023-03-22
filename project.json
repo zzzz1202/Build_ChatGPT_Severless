@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "Serverless 云平台部署",
+  "description": "手把手教你快速搭建 Serverless 应用！",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "ChatGPT 接入公众号 (Serverless)",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/6rzEy1E2JWnY3P4oVkvXe.webp.png"
 }
