@@ -355,8 +355,13 @@ $schema: Dialog
         - |
          新建终端后，输入以下指令安装指定模块👇
          ```python
-         pip3 install 模块名称 -t 
+         pip install Flask==1.0.2 -i https://pypi.douban.com/simple
          ```
+         ```python
+         pip install wechatpy==1.8.18 -i https://pypi.douban.com/simple
+         ```
+         
+ 
     - 发言:
         谁: 吴枫
         说:  
