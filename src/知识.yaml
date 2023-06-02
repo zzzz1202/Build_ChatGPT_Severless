@@ -346,25 +346,27 @@ $schema: Dialog
 
         - 不过云函数 Python 环境**自带模块**较少，为了保证上传完文件就能运行，我已经**提前把代码所需要的依赖库放到代码包中**。
 
-        - 如果你后续想要自己部署云函数，可以选择打开终端直接安装，安装方法如下👇
+        - 当然你也可以选择打开终端直接安装，安装方法如下👇
     - 图片:
         地址: https://res.pandateacher.com/WTU185PG1678951385338.png
     - 发言:
         谁: 吴枫
         说:  
         - |
-         新建终端后，输入以下指令安装指定模块👇
+         为了能顺利运行，还需输入以下指令安装指定模块👇
          ```python
          pip install Flask==1.0.2 -i https://pypi.douban.com/simple
          ```
          ```python
          pip install wechatpy==1.8.18 -i https://pypi.douban.com/simple
          ```
-         
- 
+    - 图片:
+        地址: https://res.pandateacher.com/6P2XUM531685686807507.png
+
     - 发言:
         谁: 吴枫
         说:  
+        - 这样就是安装成功了，需要把两个模块都安装好。
         - 回到我们的【函数代码】界面，下滑找到并点击 **main.py** 文件，找到图中的文字，将它替换为你的 FCkey 。
     - 旁白: FCkey 需要联系助教老师获取 
 
