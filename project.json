@@ -1,7 +1,7 @@
 {
   "name": "Serverless 云平台部署",
   "description": "手把手教你快速搭建 Serverless 应用！",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "main": "main",
   "input": "src",
   "output": "out",
