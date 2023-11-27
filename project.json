@@ -1,6 +1,6 @@
 {
-  "name": "Serverless 云平台部署",
-  "description": "手把手教你快速搭建 Serverless 应用！",
+  "name": "Serverless云服务架构",
+  "description": "极简部署，云端性能全开。",
   "version": "0.0.3",
   "main": "main",
   "input": "src",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/5895f0c1/6rzEy1E2JWnY3P4oVkvXe.webp.png"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/fJOvJfKo13wWGlxLeOlnR.webp.png"
 }
