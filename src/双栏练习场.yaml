@@ -203,10 +203,11 @@ $schema: Dialog
       谁: 吴枫
       说:
       - |
-       首先需要点击一下【高级配置】的选项，才会出现以下配置内容👇
+       接下来需要点击一下【高级配置】的选项，才会出现以下配置内容👇
        * **命名空间**：默认为 default ，也可以选择其它空间部署。 
        * **启动命令**: 对于 Web 函数而言，这段命令必须配置，保证 Web Server 在函数环境中可以正常启动，云函数会自动生成一个文件名为 scf_bootstrap 的文件，用于存放这段启动命令。
       - 这部分需要将【启动命令】中的文件名“app.py”替换为代码文件中的 <strong><font color=LightSeaGreen>main.py</strong></font>。
+      
   - 图片: #找到main文件
       地址: https://res.pandateacher.com/JLEMPGFU1678947992233.png
   - 发言:
