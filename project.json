@@ -1,7 +1,7 @@
 {
   "name": "Serverless云服务架构",
   "description": "极简部署，云端性能全开。",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "main": "main",
   "input": "src",
   "output": "out",
